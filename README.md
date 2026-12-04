@@ -56,3 +56,7 @@ write it to application logs. Use the prototype with text approved for this
 purpose. Generated explanations can miss context or make mistakes; compare
 important details with the complete policy. This is an educational reading aid,
 not legal advice.
+
+## Project Maintenance
+
+Continued reviewing project functionality, documentation, and overall organization to support ongoing development of ClearPolicy.
